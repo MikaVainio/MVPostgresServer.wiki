@@ -10,15 +10,52 @@ Käyttöjärjestelmänä on Debian 10.2. Asennus tehdtiin suomeksi, jolloin saat
 | User Full Name | Mika Vainio |
 | User Name | mikav |
 | User password | Q2werty |
-| Desktop Environment | Gnome |
+| Desktop Environment | KDE Plasma |
 
 ## VMWare Tools
 VMWare Tools -asennus ei onnistu 10.2 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin Open VM Tools.
 
 ```
+su
 apt-get update
 apt-get install open-vm-tools
 ```
 # EDB PostgreSQL
+Koneeseen asennettiin PostgreSQL versio 11 jakelun virallisesta repositoriosta.
 
+```
+su
+apt-get update
+apt-get install postgresql-11
+```
+## Pääkäyttäjän määrittely
+Asennus ei luo pääkäyttäjälle salasanaa. Se määritellään seuraavasti:
+```
+su
+su - postgres
+psql -c "alter user postgres with password 'Q2werty'" 
+ALTER ROLE
+```
+## PgAdmin 4 pääkäyttötyökalu
+Pääkäyttötoimia varten koneeseen asennettiin PgAdmin 4 sekä Apache 2 web-palvelin.
 
+Asennuksessa otetaan käyttöön erillinen repositorio ja siihen liittyvät salausavaimet:
+
+```
+su
+apt-get install curl ca-certificates gnupg
+curl https://www.postgresql.org/media/keys/ACCC4CF8.asc | apt-key add -
+```
+Lisäyksen jälkeen muokataan `pgdg.list`-tiedostoa komennolla:
+```
+nano /etc/apt/sources.list.d/pgdg.list
+```
+Tiedostoon lisätään rivi:
+```
+deb http://apt.postgresql.org/pub/repos/apt/ buster-pgdg main
+```
+Tiedosto tallennetaan ja suljetaan `nano`-editori. Web-aplvelimen ja pääkäyttötyökalun asennus käynnistetään komennoilla:
+```
+apt-get update
+apt-get install pgadmin4  pgadmin4-apache2
+```
