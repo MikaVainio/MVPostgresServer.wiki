@@ -29,7 +29,7 @@ apt-get update
 apt-get install postgresql-11
 ```
 ## Pääkäyttäjän määrittely
-Asennus ei luo pääkäyttäjälle salasanaa. Se määritellään seuraavasti:
+Asennus ei luo pääkäyttäjälle `postgres` salasanaa. Se määritellään seuraavasti:
 ```
 su
 su - postgres
