@@ -28,8 +28,9 @@ su
 apt-get update
 apt-get install postgresql-11
 ```
-## Asennushakemistot
+## Asennus- ja asetushakemistot
 Tietokantapalvelimen asennushakemisto on`/usr/share/postgresql/11/`
+
 Asetusten hakemisto on `/etc/postgresql/11/main/`
 
 Yhteydet paikalliseen lähiverkkoon on sallittu lisäämällä `pg_hba.conf`-tiedostoon seuraavat rivit:
