@@ -59,3 +59,10 @@ Tiedosto tallennetaan ja suljetaan `nano`-editori. Web-aplvelimen ja pääkäytt
 apt-get update
 apt-get install pgadmin4  pgadmin4-apache2
 ```
+## PostGIS-paikkatietolaajennus
+Paikkatietokyselyjen ja funktioiden käyttö edellyttää PostGIS-laajennuksen asentamisen.
+
+```
+apt-get update
+apt install postgis postgresql-11-postgis-2.5
+```
