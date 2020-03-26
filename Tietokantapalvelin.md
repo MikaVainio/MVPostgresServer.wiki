@@ -1,5 +1,5 @@
 # Peruskäyttöjärjestelmän asennus
-Käyttöjärjestelmänä on Debian 10.2. Asennus tehdtiin suomeksi, jolloin saatiin maa-asetukset tietokantakäyttöön sopiviksi.
+Käyttöjärjestelmänä on Debian 10.3. Asennus tehtiin suomeksi, jolloin saatiin maa-asetukset tietokantakäyttöön sopiviksi.
 
 | Asetus | Arvo |
 |---|---|
@@ -10,10 +10,10 @@ Käyttöjärjestelmänä on Debian 10.2. Asennus tehdtiin suomeksi, jolloin saat
 | User Full Name | Mika Vainio |
 | User Name | mikav |
 | User password | Q2werty |
-| Desktop Environment | KDE Plasma |
+| Desktop Environment | Gnome, KDE Plasma, Mate |
 
 ## VMWare Tools
-VMWare Tools -asennus ei onnistu 10.2 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin Open VM Tools.
+VMWare Tools -asennus ei onnistu 10.3 versioon puuttuvien kirjastojen takia. Tästä syystä asennettiin Open VM Tools.
 
 ```
 su
