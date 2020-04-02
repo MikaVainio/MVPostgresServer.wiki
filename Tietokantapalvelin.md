@@ -20,6 +20,13 @@ su
 apt-get update
 apt-get install open-vm-tools
 ```
+## Sudoers-ryhmän päivitys
+Oma käyttäjätunnus listättiin super user käyttäjiin
+```
+su -l
+usermod -aG sudo mikav
+```
+
 # EDB PostgreSQL
 Koneeseen asennettiin PostgreSQL versio 11 jakelun virallisesta repositoriosta.
 
