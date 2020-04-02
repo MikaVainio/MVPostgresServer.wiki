@@ -32,9 +32,9 @@ CREATE ROLE gisuser WITH
   NOCREATEROLE
   NOREPLICATION
   ENCRYPTED PASSWORD 'Q2werty';
-```
 
 COMMENT ON ROLE gisuser IS 'Paikkatieto-ohjelmille tarkoitettu käyttäjätunnus';
+```
 # GIS -paikkatietokanta
 ```
 -- Database: paikkatiedot
