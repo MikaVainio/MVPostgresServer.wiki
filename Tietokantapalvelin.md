@@ -81,3 +81,8 @@ Paikkatietokyselyjen ja funktioiden käyttö edellyttää PostGIS-laajennuksen a
 apt-get update
 apt install postgis postgresql-11-postgis-2.5
 ```
+PostgreSQL 12 tukee postGIS 3-versiota
+```
+pt-get update
+apt install postgis postgresql-12-postgis-3
+```
