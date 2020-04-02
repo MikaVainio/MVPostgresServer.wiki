@@ -1,6 +1,7 @@
 # Hallintatietokanta
 
 # Roolit
+Sovelluksia varten on luotu seuraavat käyttäjäroolit:
 
 ## Excel-käyttäjä
 ```
@@ -59,6 +60,7 @@ GRANT TEMPORARY ON DATABASE paikkatiedot TO gisuser;
 GRANT TEMPORARY, CONNECT ON DATABASE paikkatiedot TO PUBLIC;
 ```
 ## Paikkatietolaajennus
+Paikkatieto-ohjelmaa varten tietokantaan asennettiin PostGIS-laajennus.
 ```
 -- Extension: postgis
 
